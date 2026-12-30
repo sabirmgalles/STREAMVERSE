@@ -1,0 +1,25 @@
+{
+  "name": "streamverse",
+  "version": "1.0.0",
+  "description": "StreamVerse – plateforme de streaming complète (créée par Sabir MGALLES)",
+  "author": "Sabir MGALLES",
+  "license": "MIT",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "geoip-lite": "^1.4.10",
+    "helmet": "^9.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.5.0",
+    "nodemailer": "^11.4.1"
+  }
+}
